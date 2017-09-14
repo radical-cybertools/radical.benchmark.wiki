@@ -1,3 +1,3 @@
 # Misc
 
-[[initial tests]]
+ * [[initial tests]]
