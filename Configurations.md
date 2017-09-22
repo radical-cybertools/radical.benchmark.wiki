@@ -1,4 +1,4 @@
-# Titan configuration
+# Titan
 
 ```
 export RADICAL_SAGA_PTY_VERBOSE="DEBUG"
@@ -13,7 +13,7 @@ module swap PrgEnv-pgi PrgEnv-gnu
 module load python
 ```
 
-## RADICAL-Pilot configuration
+## RADICAL-Pilot
 
  * ornl.titan_orte
  * umgr DB pull delay: 30sec; bulk collection time: 5sec; bulk size: 1024
