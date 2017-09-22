@@ -7,4 +7,6 @@
    * Candidate workloads: [NTL9](https://github.com/radical-cybertools/radical.benchmark/tree/master/gromacs-benchmark/data-ntl9), [BTPI](https://github.com/radical-cybertools/radical.benchmark/tree/master/gromacs-benchmark/data-bpti), John's workload
 3. Plot and present preliminary data
 4. Package benchmark application
+   * Deploy MongoDB via OpenShift (done)
+   * Package RADICAL-Pilot into a container that can be deployed via OpenShift (ongoing)
 
