@@ -1,7 +1,7 @@
 # Activities
 
 1. Choose MD workload:
-   * [NTL9 and BTPI](https://github.com/radical-cybertools/radical.benchmark/blob/master/gromacs-benchmark/plotme.ipynb)
+   * [Gromacs with NTL9 and BTPI systems](https://github.com/radical-cybertools/radical.benchmark/blob/master/gromacs-benchmark/plotme.ipynb)
    * John's workload (waiting for it)
 2. Run RP at scale on Titan (both `/bin/sleep` and the real workload)
    * [[Configurations]]
